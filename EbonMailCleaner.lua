@@ -36,7 +36,7 @@ local function StartMassDelete()
     deletedCount = 0
     -- Print initialization message so players know it's working
     print("|cffffd100EbonMailCleaner:|r Scanning inbox and cleaning pending sales... Please wait.")
-    deleteTimer = C_Timer.NewTicker(0.5, DeleteNextMail)
+    deleteTimer = C_Timer.NewTicker(0.3, DeleteNextMail)
 end
 
 -- ==========================================
