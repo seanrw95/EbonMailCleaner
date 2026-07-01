@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: Ebon Mail Cleaner
+## Notes: Mass deletion of unwanted sale spam!
+## Author: seanrw95
+EbonMailCleaner.lua
